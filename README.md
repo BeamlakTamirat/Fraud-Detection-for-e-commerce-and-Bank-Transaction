@@ -1,25 +1,30 @@
-# Improved Detection of Fraud Cases in E-commerce and Bank Transactions
+# 🛡️ Fraud Detection System for E-Commerce & Banking
 
-## Project Overview
+## 📋 Overview
 
-This project aims to improve the detection of fraudulent activities in e-commerce and bank transactions by leveraging data preprocessing, exploratory data analysis (EDA), feature engineering techniques, model building, evaluation, explainability, and deployment. The project integrates data from various sources, including transaction data and geolocation data based on IP addresses, to enhance fraud detection models.
+This machine learning project focuses on building an intelligent fraud detection system for e-commerce and banking transactions. By combining advanced data science techniques with explainable AI, this system helps identify fraudulent patterns in real-time transaction data.
+
+### 🎯 Key Features
+
+- **Multi-Source Data Integration**: Combines transaction data with IP-based geolocation for enhanced fraud signals
+- **Advanced ML Models**: Implements Random Forest, Gradient Boosting, and Neural Networks
+- **Explainable AI**: Uses SHAP and LIME for model interpretability
+- **Production-Ready API**: Flask-based REST API with Docker deployment
+- **Comprehensive Testing**: Unit tests for all critical components
 
 ## Table of Contents
 
-- [Project Overview](#project-overview)
-- [Table of Contents](#table-of-contents)
-- [Project Structure](#project-structure)
-- [Requirements](#requirements)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Data Preprocessing and Analysis](#data-preprocessing-and-analysis)
-- [Exploratory Data Analysis (EDA)](#exploratory-data-analysis-eda)
-- [Geolocation Analysis](#geolocation-analysis)
-- [Model Building and Training](#model-building-and-training)
-- [Model Explainability](#model-explainability)
-- [Model Deployment and API Development](#model-deployment-and-api-development)
-- [Contributors](#contributors)
-- [License](#license)
+- [📋 Overview](#-overview)
+- [🎯 Key Features](#-key-features)
+- [📁 Project Structure](#project-structure)
+- [⚙️ Requirements](#requirements)
+- [💻 Installation](#installation)
+- [🚀 Quick Start](#-quick-start)
+- [🔬 Data Analysis](#data-preprocessing-and-analysis)
+- [🤖 Model Building](#model-building-and-training)
+- [🔍 Model Explainability](#model-explainability)
+- [🚢 Deployment](#model-deployment-and-api-development)
+- [👤 Author](#contributors)
 
 ## Project Structure
 
@@ -83,39 +88,46 @@ fraud_detection/
 
 ## Installation
 
-1. Clone the repository:
-   ```sh
-   git clone https://github.com/yourusername/fraud-detection.git
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/BeamlakTamirat/Fraud-Detection-for-e-commerce-and-Bank-Transaction.git
+   cd Fraud-Detection-for-e-commerce-and-Bank-Transaction
    ```
-2. Navigate to the project directory:
-   ```sh
-   cd fraud-detection
+
+2. **Set up Python environment:**
+   ```bash
+   python3 -m venv venv
+   source venv/bin/activate  # On Windows: venv\Scripts\activate
    ```
-3. Create a virtual environment:
-   ```sh
-   python -m venv venv
-   ```
-4. Activate the virtual environment:
-   - On Windows:
-     ```sh
-     .\venv\Scripts\activate
-     ```
-   - On macOS/Linux:
-     ```sh
-     source venv/bin/activate
-     ```
-5. Install the required packages:
-   ```sh
+3. **Install dependencies:**
+   ```bash
    pip install -r requirements.txt
    ```
 
-## Usage
-
-1. Place your raw data files (`Fraud_Data.csv`, `creditcard.csv`, `IpAddress_to_Country.csv`) in the `data/raw` directory.
-2. Run the main notebook or script to preprocess data, perform EDA, merge datasets, and build models:
-   ```sh
-   jupyter notebook notebooks/01_data_analysis.ipynb
+4. **Run the notebooks:**
+   ```bash
+   jupyter notebook notebooks/
    ```
+
+## 🚀 Quick Start
+
+### Data Preparation
+Place your datasets in the `data/raw/` directory:
+- `Fraud_Data.csv` - E-commerce fraud transaction data
+- `creditcard.csv` - Credit card transaction data  
+- `IpAddress_to_Country.csv` - IP geolocation mapping
+
+### Running the Analysis
+```bash
+# Open the main analysis notebook
+jupyter notebook notebooks/01_data_analysis.ipynb
+
+# Train models with MLflow tracking
+python -m notebooks.model_building_and_training
+
+# Start the Flask API
+python api/serve_model.py
+```
 
 ## Data Preprocessing and Analysis
 
@@ -705,6 +717,20 @@ python serve_model.py
 
 This will start the Flask development server. Open a web browser and go to `http://localhost:5000/`. You should see the form where you can input data and get the fraud detection result.
 
-## Contributors
+---
 
-- [Beamlak Tamirat](https://github.com/BeamlakTamirat)
+## 👤 Author
+
+**Beamlak Tamirat**
+- GitHub: [@BeamlakTamirat](https://github.com/BeamlakTamirat)
+- Project: [Fraud Detection for E-Commerce & Banking](https://github.com/BeamlakTamirat/Fraud-Detection-for-e-commerce-and-Bank-Transaction)
+
+---
+
+## 📜 License
+
+This project is available for educational and research purposes.
+
+---
+
+⭐ If you find this project helpful, please consider giving it a star on GitHub!
